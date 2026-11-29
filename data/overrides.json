@@ -4715,11 +4715,11 @@
   "date": "2026-10-26"
  },
  "JO:UZ": {
-  "status": "e-visa",
-  "days": 30,
-  "reason": "Jordan appears in Appendix 1 (countries eligible for an electronic entry visa) of the official list published by the Embassy of Uzbekistan in Poland (MFA); the seed dataset’s visa free (30 days) value is incorrect.",
-  "source": "https://poland.mfa.uz/page/2537",
-  "date": "2026-10-26"
+  "status": "visa free",
+  "reason": "Cabinet Resolution No. 662, Annex 5 item 857 lists Jordan in the 30-day visa-free group. The e-visa.gov.uz portal still lists Jordan under e-visa, but the current Resolution No. 408 governs.",
+  "source": "https://lex.uz/docs/-512233?ONDATE=22.10.2025",
+  "date": "2026-11-29",
+  "days": 30
  },
  "IR:UZ": {
   "status": "e-visa",
@@ -5595,11 +5595,10 @@
   "date": "2026-10-26"
  },
  "BR:SA": {
-  "status": "visa on arrival",
-  "days": 90,
-  "reason": "Brazil is on the Permitted Country list in clause 3.3 of the official Saudi eVisa Terms & Conditions (tourist visa on arrival / e-Visa, stays up to 90 days); the seed dataset’s e-visa value is incorrect.",
-  "source": "https://visa.visitsaudi.com/Home/TermsConditions",
-  "date": "2026-10-26"
+  "status": "visa required",
+  "reason": "Visit Saudi checker data lists Brazil as \"noneligible\", and the eVisa portal homepage 72-country list does not include Brazil. The eVisa Terms page still lists Brazil, but that page is stale (it also still lists Russia as e-visa eligible, although the Russia–Saudi mutual visa exemption entered into force 11 May 2026). Decided per checker data + homepage + ministry announcement.",
+  "source": "https://www.visitsaudi.com/bin/api/v1/geo/countries?locale=en",
+  "date": "2026-11-29"
  },
  "GY:SA": {
   "status": "visa on arrival",
@@ -5640,10 +5639,11 @@
   "date": "2026-10-26"
  },
  "MX:SA": {
-  "status": "visa required",
-  "reason": "Mexico is not on the official Permitted Country list; its only self-service channel is the Package Visa programme (combined flight-and-hotel booking), otherwise a consular visa is required in advance. The seed dataset’s e-visa value is incorrect.",
-  "source": "https://www.visitsaudi.com/en/campaigns/package-visa",
-  "date": "2026-10-26"
+  "status": "visa on arrival",
+  "reason": "Visit Saudi checker data lists Mexico as \"eligible\" (eVisa + visa on arrival + transit, 90 days). One of four countries added to the 72 eligible countries by the 5 Nov 2026 MOFA / Ministry of Tourism announcement; Mexico previously only had the Package Visa route.",
+  "source": "https://www.visitsaudi.com/bin/api/v1/geo/countries?locale=en",
+  "date": "2026-11-29",
+  "days": 90
  },
  "PK:SA": {
   "status": "visa required",
@@ -5676,10 +5676,11 @@
   "date": "2026-10-26"
  },
  "BA:SA": {
-  "status": "visa required",
-  "reason": "Bosnia & Herzegovina is not on the Permitted Country list of the official Saudi eVisa portal; under Article 6 of the Tourist Visa Regulations its nationals apply through a Saudi diplomatic mission or the digital embassy. The seed dataset’s e-visa value is incorrect.",
-  "source": "https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/tourism-regulations/Tourist-Visa-Regulations-En-V012.pdf",
-  "date": "2026-10-26"
+  "status": "visa on arrival",
+  "reason": "Visit Saudi checker data lists Bosnia and Herzegovina as \"eligible\" (eVisa + visa on arrival + transit, 90 days). One of four countries added to the 72 eligible countries by the 5 Nov 2026 MOFA / Ministry of Tourism announcement (Mexico, Bosnia and Herzegovina, Serbia, North Macedonia).",
+  "source": "https://www.visitsaudi.com/bin/api/v1/geo/countries?locale=en",
+  "date": "2026-11-29",
+  "days": 90
  },
  "BF:SA": {
   "status": "visa required",
@@ -6078,10 +6079,11 @@
   "date": "2026-10-26"
  },
  "RS:SA": {
-  "status": "visa required",
-  "reason": "Serbia is not on the Permitted Country list of the official Saudi eVisa portal; under Article 6 of the Tourist Visa Regulations its nationals apply through a Saudi diplomatic mission or the digital embassy. The seed dataset’s e-visa value is incorrect.",
-  "source": "https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/tourism-regulations/Tourist-Visa-Regulations-En-V012.pdf",
-  "date": "2026-10-26"
+  "status": "visa on arrival",
+  "reason": "Visit Saudi checker data lists Serbia as \"eligible\" (eVisa + visa on arrival + transit, 90 days). One of four countries added to the 72 eligible countries by the 5 Nov 2026 MOFA / Ministry of Tourism announcement.",
+  "source": "https://www.visitsaudi.com/bin/api/v1/geo/countries?locale=en",
+  "date": "2026-11-29",
+  "days": 90
  },
  "RW:SA": {
   "status": "visa required",
@@ -59645,5 +59647,112 @@
   "reason": "MOI lists a free on-arrival tourist visa for a maximum of 90 days for Ukrainian nationals; previously recorded as 30 days.",
   "source": "https://portal.moi.gov.qa/wps/portal/MOIInternet/departmentcommittees/ganationalborderexpatriateaffairs/!ut/p/a1/rZLLTsMwEEW_hUWWwRMnbRN2aXn0ARSUIkg2aJxMUkuNEznD8-tJC2IFVJXwyh4dz51rX5GJB5EZfNYVsm4MbrbnbPh4HUHsRUtYLCfRWb-NF6vl9EYmsRT3IhNZbrjltUhf8nqjlasNkzXELhkHOnQLatFyTYbzpq41M5EDFRmyuMGi1kZ3bHeKTWm-lDW_qcYWZDs0Bb22yFYjE5Ylats5kEs5jGAr3ua6EOkoAoygLNxcDtENfA9cpEC6mPtAVCpP5qp3k_ZuZnEYTD3wFuEUQoiT1Xw1Xk4kgLfPbNrfH_0K3AYiOXCgPQ29_244OrjhfG8AxiJLz2dPafWZhZ6eT09n4CewuLgc-v0DX15N5OQWIBx8AX_9wA6AX1YM24GqTaN22Uxjo_ywEpmlkizZ4yfbl9fM7YkDDryoPokdg3TgJ3jddCweviGRkHm8S0Rb16H_5qIKwR-0z-837Vl5xQMVxEdHH7thNxo!/?1dmy&urile=wcm%3Apath%3A%2Fwcmlib-internet-en%2Fsa-departmentcommittee%2Fgeneraladministrationofnationalitybordersandexpatriateaffairs%2F937038a1-7068-4e28-9743-afcf845c3706",
   "date": "2026-11-23"
+ },
+ "MU:KZ": {
+  "status": "visa on arrival",
+  "reason": "The MFA visa-regime table (updated 21 Aug 2026) lists Mauritius as \"visa on the arrival\" for all passport types; the seed dataset's e-visa status is superseded. The table does not state the visa-on-arrival duration.",
+  "source": "https://www.gov.kz/org/mfa/press/article/details/6764?lang=en",
+  "date": "2026-11-26"
+ },
+ "BA:KZ": {
+  "status": "visa required",
+  "reason": "The MFA visa-regime table lists Bosnia and Herzegovina as visa-required for ordinary passports, and the e-Visa Annex 1 list of 105 states does not include Bosnia and Herzegovina; the seed dataset's e-visa status is incorrect.",
+  "source": "https://www.gov.kz/org/mfa/press/article/details/6764?lang=en",
+  "date": "2026-11-26"
+ },
+ "EG:KZ": {
+  "status": "visa required",
+  "reason": "The MFA visa-regime table lists Egypt as visa-required for ordinary passports, and the e-Visa Annex 1 list of 105 states does not include Egypt; the seed dataset's e-visa status is incorrect.",
+  "source": "https://www.gov.kz/org/mfa/press/article/details/6764?lang=en",
+  "date": "2026-11-26"
+ },
+ "PS:KZ": {
+  "status": "visa required",
+  "reason": "Palestine is not listed on the MFA visa-regime table and is not on the e-Visa Annex 1 list of 105 states; no official source supports e-visa eligibility; the seed dataset's e-visa status is incorrect.",
+  "source": "https://www.gov.kz/org/mfa/press/article/details/6764?lang=en",
+  "date": "2026-11-26"
+ },
+ "TW:KZ": {
+  "status": "visa required",
+  "reason": "Taiwan is not listed on the MFA visa-regime table and is not on the e-Visa Annex 1 list of 105 states; no official source supports e-visa eligibility; the seed dataset's e-visa status is incorrect.",
+  "source": "https://www.gov.kz/org/mfa/press/article/details/6764?lang=en",
+  "date": "2026-11-26"
+ },
+ "JO:AZ": {
+  "status": "visa free",
+  "reason": "MFA visa-free list, group II (bilateral, ordinary passports) lists Jordan at 90 days; Jordan is absent from the ASAN e-visa list. The seed e-visa value is incorrect.",
+  "source": "https://mfa.gov.az/en/category/visa/visa-free-countries",
+  "date": "2026-11-29",
+  "days": 90
+ },
+ "ME:AZ": {
+  "status": "e-visa",
+  "reason": "Montenegro is on the ASAN e-visa country list. The MFA group III entry (Montenegro, 90 days) is the outbound table for Azerbaijani citizens travelling abroad, not an inbound rule; the seed visa-free value misreads it.",
+  "source": "https://evisa.gov.az/en/countries",
+  "date": "2026-11-29",
+  "days": 30
+ },
+ "MY:AZ": {
+  "status": "e-visa",
+  "reason": "Malaysia is on the ASAN e-visa country list. The MFA group III entry (Malaysia, 30 days) is the outbound table for Azerbaijani citizens, not an inbound rule; the seed visa-free value misreads it.",
+  "source": "https://evisa.gov.az/en/countries",
+  "date": "2026-11-29",
+  "days": 30
+ },
+ "MK:SA": {
+  "status": "visa on arrival",
+  "reason": "Visit Saudi checker data lists North Macedonia as \"eligible\" (eVisa + visa on arrival + transit, 90 days). One of four countries added to the 72 eligible countries by the 5 Nov 2026 MOFA / Ministry of Tourism announcement.",
+  "source": "https://www.visitsaudi.com/bin/api/v1/geo/countries?locale=en",
+  "date": "2026-11-29",
+  "days": 90
+ },
+ "TJ:SA": {
+  "status": "e-visa",
+  "reason": "Visit Saudi checker data lists Tajikistan as \"Group C\". Group C offers only eVisa + transit/stopover — no visa on arrival. The eVisa is a one-year multiple-entry visa, stay no more than 90 consecutive days.",
+  "source": "https://www.visitsaudi.com/bin/api/v1/geo/countries?locale=en",
+  "date": "2026-11-29",
+  "days": 90
+ },
+ "UZ:SA": {
+  "status": "e-visa",
+  "reason": "Visit Saudi checker data lists Uzbekistan as \"Group C\". Group C offers only eVisa + transit/stopover — no visa on arrival. The eVisa is a one-year multiple-entry visa, stay no more than 90 consecutive days.",
+  "source": "https://www.visitsaudi.com/bin/api/v1/geo/countries?locale=en",
+  "date": "2026-11-29",
+  "days": 90
+ },
+ "BH:UZ": {
+  "status": "visa free",
+  "reason": "Presidential Decree UP-87 of 15 May 2025: visa-free regime of 30 days for citizens of Bahrain from 1 Jun 2025; confirmed by Cabinet Resolution No. 662, Annex 5 item 851.",
+  "source": "https://lex.uz/docs/-512233?ONDATE=22.10.2025",
+  "date": "2026-11-29",
+  "days": 30
+ },
+ "KW:UZ": {
+  "status": "visa free",
+  "reason": "Presidential Decree UP-87 of 15 May 2025: visa-free regime of 30 days for citizens of Kuwait from 1 Jun 2025; confirmed by Cabinet Resolution No. 662, Annex 5 item 855.",
+  "source": "https://lex.uz/docs/-512233?ONDATE=22.10.2025",
+  "date": "2026-11-29",
+  "days": 30
+ },
+ "OM:UZ": {
+  "status": "visa free",
+  "reason": "Presidential Decree UP-87 of 15 May 2025: visa-free regime of 30 days for citizens of Oman from 1 Jun 2025; confirmed by Cabinet Resolution No. 662, Annex 5 item 853, and by the MFA Embassy in Oman notice.",
+  "source": "https://lex.uz/docs/-512233?ONDATE=22.10.2025",
+  "date": "2026-11-29",
+  "days": 30
+ },
+ "US:UZ": {
+  "status": "visa free",
+  "reason": "Presidential Decree UP-203 of 3 Nov 2025: visa-free regime of up to 30 days for US citizens from 1 Jan 2026. Corroborated by the UzA (National News Agency) report of 20 Nov 2026.",
+  "source": "https://lex.uz/Pages/GetPdf.aspx?file=LexUz_8047067.pdf",
+  "date": "2026-11-29",
+  "days": 30
+ },
+ "HK:UZ": {
+  "status": "visa free",
+  "reason": "Cabinet Resolution No. 408 Annex 5 item 86 + note 5: Hong Kong SAR, visa-free for no more than 7 days, via international airports only, with a return ticket and carrier pre-submitted passenger data. MFA visa pages still showing 10 days are the old summary; the China–Uzbekistan mutual exemption agreement expressly does not apply to Hong Kong and Macao.",
+  "source": "https://lex.uz/docs/-512233?ONDATE=22.10.2025",
+  "date": "2026-11-29",
+  "days": 7
  }
 }
