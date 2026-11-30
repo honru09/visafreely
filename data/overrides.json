@@ -4536,10 +4536,10 @@
  },
  "KZ:AM": {
   "status": "visa free",
-  "days": 90,
-  "reason": "Citizens of Kazakhstan may enter and stay in Armenia without a visa for up to 90 days from the date of crossing the border per the bilateral agreement and official MFA regulations; the seed dataset’s 180-day figure is incorrect.",
+  "reason": "Kazakhstan is listed in the MFA bilateral table as \"All types of passports\"; the MFA default is 180 days per year and no agreement sets 90 days for Kazakhstan. The 10-26 override claiming a 90-day bilateral term has no agreement text behind it.",
   "source": "https://www.mfa.am/en/whoneedvisa",
-  "date": "2026-10-26"
+  "date": "2026-11-30",
+  "days": 180
  },
  "MO:AM": {
   "status": "visa free",
@@ -4557,17 +4557,17 @@
  },
  "TJ:AM": {
   "status": "visa free",
-  "days": 90,
-  "reason": "Citizens of Tajikistan may enter and stay in Armenia without a visa for up to 90 days within a 180-day period per the bilateral agreement and official MFA regulations; the seed dataset’s 180-day figure is incorrect.",
+  "reason": "Tajikistan is listed in the MFA bilateral table as \"All types of passports\"; the MFA default is 180 days per year and no agreement sets 90 days for Tajikistan. The 10-26 override claiming a 90-day bilateral term has no agreement text behind it.",
   "source": "https://www.mfa.am/en/whoneedvisa",
-  "date": "2026-10-26"
+  "date": "2026-11-30",
+  "days": 180
  },
  "UY:AM": {
   "status": "visa free",
-  "days": 90,
-  "reason": "Citizens of Uruguay may enter and stay in Armenia without a visa for up to 90 days in a year under the bilateral agreement; the seed dataset’s 180-day figure is incorrect.",
+  "reason": "Uruguay is listed in the MFA bilateral table as \"All types of passports\"; the MFA default is 180 days per year and no agreement sets 90 days for Uruguay. The 10-26 override claiming a 90-day bilateral term has no agreement text behind it.",
   "source": "https://www.mfa.am/en/whoneedvisa",
-  "date": "2026-10-26"
+  "date": "2026-11-30",
+  "days": 180
  },
  "XK:AM": {
   "status": "visa required",
@@ -5260,11 +5260,11 @@
   "date": "2026-10-26"
  },
  "TR:TJ": {
-  "status": "visa free",
-  "days": 30,
-  "reason": "Official Tajik MFA sources set this pair to visa free (30 days); the seed dataset’s visa required value is incorrect.",
-  "source": "https://mfa.tj/en/brussels/consular-issues/consular-services/standard-visa",
-  "date": "2026-10-26"
+  "status": "e-visa",
+  "reason": "Entry-rules table (National column): Türkiye — visa; the visa-free regime for Turkish ordinary passports ended 20 April 2024. Türkiye is item 92 (Turkish Republic) in the Resolution No. 31 Annex list of states eligible for a visa under the simplified procedure, i.e. e-visa eligible; e-visa stay up to 60 days. The 10-26 override relied on a 2021 Brussels embassy page.",
+  "source": "https://consular.tj/en/pages/pravila-oformlenija-vydachi-vizy-i-jelektronnoj-vizy-respubliki-tadzhikistan-inostrannym-grazhdanam-i-licam-bez-grazhdanstva/",
+  "date": "2026-11-30",
+  "days": 60
  },
  "VA:TJ": {
   "status": "visa free",
@@ -5425,10 +5425,11 @@
   "date": "2026-10-26"
  },
  "FM:TJ": {
-  "status": "visa required",
-  "reason": "Micronesia appears in none of Tajikistan’s official positive lists (visa-free or simplified-procedure / e-Visa), which operate as a closed system; a consular visa is required in advance. The seed dataset’s e-visa value is incorrect.",
-  "source": "https://mfa.tj/en/brussels/consular-issues/consular-services/standard-visa",
-  "date": "2026-10-26"
+  "status": "visa free",
+  "reason": "Consular Department entry-rules table (National column): Federated States of Micronesia — visa free up to 30 days. The 10-26 override relied on a 2021 Brussels embassy page predating the 2022/2024 unilateral visa-free regime.",
+  "source": "https://consular.tj/en/pages/entry-rules/",
+  "date": "2026-11-30",
+  "days": 30
  },
  "GA:TJ": {
   "status": "visa required",
@@ -5473,10 +5474,10 @@
   "date": "2026-10-26"
  },
  "KP:TJ": {
-  "status": "visa required",
-  "reason": "North Korea appears in none of Tajikistan’s official positive lists (visa-free or simplified-procedure / e-Visa), which operate as a closed system; a consular visa is required in advance. The seed dataset’s e-visa value is incorrect.",
-  "source": "https://mfa.tj/en/brussels/consular-issues/consular-services/standard-visa",
-  "date": "2026-10-26"
+  "status": "visa free",
+  "reason": "Consular Department entry-rules table: Democratic People's Republic of Korea — indefinitely (all columns). The 10-26 override relied on a 2021 Brussels embassy page predating the current table.",
+  "source": "https://consular.tj/en/pages/entry-rules/",
+  "date": "2026-11-30"
  },
  "LR:TJ": {
   "status": "visa required",
@@ -59754,5 +59755,305 @@
   "source": "https://lex.uz/docs/-512233?ONDATE=22.10.2025",
   "date": "2026-11-29",
   "days": 7
+ },
+ "AE:AM": {
+  "status": "visa free",
+  "reason": "UAE–Armenia protocol (signed 12 Sep 2023, in force 1 Feb 2024) waives pre-entry visas for stays of up to 90 days, covering ordinary passports; the MFA 180-day default yields to the agreement term. The seed 180-day value misapplies the default.",
+  "source": "https://www.mofa.gov.ae/en/mediahub/news/2023/9/12/12-9-2023-uae-armenia",
+  "date": "2026-11-30",
+  "days": 90
+ },
+ "AG:TJ": {
+  "status": "visa free",
+  "reason": "Consular Department entry-rules table (National column): Antigua and Barbuda — visa free up to 30 days.",
+  "source": "https://consular.tj/en/pages/entry-rules/",
+  "date": "2026-11-30",
+  "days": 30
+ },
+ "GD:TJ": {
+  "status": "visa free",
+  "reason": "Consular Department entry-rules table (National column): Grenada — visa free up to 90 days (bilateral agreement); the seed e-visa value is incorrect.",
+  "source": "https://consular.tj/en/pages/entry-rules/",
+  "date": "2026-11-30",
+  "days": 90
+ },
+ "PA:TJ": {
+  "status": "visa free",
+  "reason": "Consular Department entry-rules table (National column): Republic of Panama — visa free up to 14 days, with no age condition.",
+  "source": "https://consular.tj/en/pages/entry-rules/",
+  "date": "2026-11-30",
+  "days": 14
+ },
+ "SR:TJ": {
+  "status": "visa free",
+  "reason": "Consular Department entry-rules table (National column): Republic of Suriname — visa free up to 90 days (bilateral agreement); the seed e-visa value is incorrect.",
+  "source": "https://consular.tj/en/pages/entry-rules/",
+  "date": "2026-11-30",
+  "days": 90
+ },
+ "UA:TJ": {
+  "status": "visa free",
+  "reason": "Consular Department entry-rules table: Ukraine — indefinitely (all columns); the seed 90-day value is superseded by the current official table.",
+  "source": "https://consular.tj/en/pages/entry-rules/",
+  "date": "2026-11-30"
+ },
+ "AL:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "BB:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "BD:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "BF:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "BJ:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "BO:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "BT:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "BZ:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "CM:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "CN:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "CO:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "CV:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "FJ:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "GB:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "GH:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "GT:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "GY:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "HN:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "IN:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "KE:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "KH:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "LA:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "MG:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "MK:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "MU:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "NI:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "PE:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "PG:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "PK:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "PS:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "PY:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "SC:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "SN:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "SV:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "TT:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "TZ:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
+ },
+ "UY:TJ": {
+  "status": "e-visa",
+  "reason": "Electronic visa status unchanged; days completed from null to the official 60-day stay limit: the e-visa is valid 90 days and the holder may stay no more than 60 calendar days (Consular Department e-visa page).",
+  "source": "https://consular.tj/en/pages/e-visa/",
+  "date": "2026-11-30",
+  "days": 60
  }
 }
