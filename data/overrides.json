@@ -5205,46 +5205,40 @@
   "date": "2026-10-26"
  },
  "CU:KG": {
-  "status": "e-visa",
-  "days": 30,
-  "reason": "No current official Kyrgyz source confirms a visa-free regime for ordinary passports of Cuba (Soviet-era treaties are not carried in current MFA materials); Cuba is in the apply-for-a-visa group of the official e-Visa portal. The seed dataset’s visa free value is incorrect.",
-  "source": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
-  "date": "2026-10-26"
+  "status": "visa free",
+  "reason": "MFA treaty list names Cuba under USSR bilateral agreements as visa-free for holders of all passport categories; Res. 855 expressly preserves treaty provisions (\"unless otherwise provided by international treaties\"). Current e-visa/30 contradicts visa-free status.",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/viza-maseleleri-5c485302378ff",
+  "date": "2026-12-03"
  },
  "ID:KG": {
   "status": "e-visa",
-  "days": 30,
-  "reason": "Kyrgyzstan has no visa-on-arrival regime in its official sources; citizens of this country are in the apply-for-a-visa group of the official e-Visa portal of the Kyrgyz MFA (tourist e-visa, up to 30 days). The seed dataset’s visa on arrival (30 days) value is incorrect.",
-  "source": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
-  "date": "2026-10-26"
+  "reason": "MFA: e-Visa system allows citizens of all foreign countries to obtain entry-exit visas for up to 90 days via the internet; no official source attaches a fixed 30-day stay to e-visa status. Dataset convention is days=null for e-visa (115 other pairs).",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/viza-maseleleri-5c485302378ff",
+  "date": "2026-12-03"
  },
  "KP:KG": {
-  "status": "e-visa",
-  "days": 30,
-  "reason": "No current official Kyrgyz source confirms a visa-free regime for ordinary passports of North Korea (Soviet-era treaties are not carried in current MFA materials); North Korea is in the apply-for-a-visa group of the official e-Visa portal. The seed dataset’s visa free value is incorrect.",
-  "source": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
-  "date": "2026-10-26"
+  "status": "visa free",
+  "reason": "MFA treaty list names DPRK (KNDR) under USSR bilateral agreements as visa-free for holders of all passport categories; Res. 855 expressly preserves treaty provisions. Current e-visa/30 contradicts visa-free status.",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/viza-maseleleri-5c485302378ff",
+  "date": "2026-12-03"
  },
  "PH:KG": {
   "status": "e-visa",
-  "days": 30,
-  "reason": "Kyrgyzstan has no visa-on-arrival regime in its official sources; citizens of this country are in the apply-for-a-visa group of the official e-Visa portal of the Kyrgyz MFA (tourist e-visa, up to 30 days). The seed dataset’s visa on arrival (30 days) value is incorrect.",
-  "source": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
-  "date": "2026-10-26"
+  "reason": "MFA: e-Visa system allows citizens of all foreign countries to obtain entry-exit visas for up to 90 days via the internet; no official source attaches a fixed 30-day stay to e-visa status. Dataset convention is days=null for e-visa (115 other pairs).",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/viza-maseleleri-5c485302378ff",
+  "date": "2026-12-03"
  },
  "ZA:KG": {
   "status": "e-visa",
-  "days": 30,
-  "reason": "Kyrgyzstan has no visa-on-arrival regime in its official sources; citizens of this country are in the apply-for-a-visa group of the official e-Visa portal of the Kyrgyz MFA (tourist e-visa, up to 30 days). The seed dataset’s visa on arrival (30 days) value is incorrect.",
-  "source": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
-  "date": "2026-10-26"
+  "reason": "MFA: e-Visa system allows citizens of all foreign countries to obtain entry-exit visas for up to 90 days via the internet; no official source attaches a fixed 30-day stay to e-visa status. Dataset convention is days=null for e-visa (115 other pairs).",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/viza-maseleleri-5c485302378ff",
+  "date": "2026-12-03"
  },
  "VE:KG": {
   "status": "e-visa",
-  "days": 30,
-  "reason": "Kyrgyzstan has no visa-on-arrival regime in its official sources; citizens of this country are in the apply-for-a-visa group of the official e-Visa portal of the Kyrgyz MFA (tourist e-visa, up to 30 days). The seed dataset’s visa on arrival (30 days) value is incorrect.",
-  "source": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
-  "date": "2026-10-26"
+  "reason": "MFA: e-Visa system allows citizens of all foreign countries to obtain entry-exit visas for up to 90 days via the internet; no official source attaches a fixed 30-day stay to e-visa status. Dataset convention is days=null for e-visa (115 other pairs).",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/viza-maseleleri-5c485302378ff",
+  "date": "2026-12-03"
  },
  "BY:TJ": {
   "status": "visa free",
@@ -60055,5 +60049,12 @@
   "source": "https://consular.tj/en/pages/e-visa/",
   "date": "2026-11-30",
   "days": 60
+ },
+ "DM:TJ": {
+  "status": "visa free",
+  "reason": "Bilateral agreement on mutual exemption of visa requirements, signed 2025-02-11, exempts holders of diplomatic, official and ordinary passports from visa requirements for stays of up to 90 days; entered into force 2025-07-17 (MFA statement quoted verbatim by Dominica News Online 2025-07-18, Trend.az and Khovar). Supersedes the unilateral 55-and-over 14-day regime for Dominica.",
+  "source": "https://www.mfa.tj/en/main/view/16589/the-signing-ceremony-of-the-agreement-on-the-exemption-of-visa-requirements-between-tajikistan-and-the-commonwealth-of-dominica",
+  "date": "2026-12-03",
+  "days": 90
  }
 }
