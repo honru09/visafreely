@@ -479,11 +479,10 @@
   "date": "2026-10-27"
  },
  "CN:IN": {
-  "status": "e-visa",
-  "reason": "India resumed tourist e-Visas for Chinese nationals on 24 July 2025 (Indian Embassy in Beijing announcement; MEA confirmed the regime fully functional in Nov 2025). The dataset predates the resumption.",
-  "source": "https://sansad.in/getFile/annex/270/AU4404_RhOFvG.pdf",
-  "date": "2026-10-25",
-  "days": 30
+  "status": "visa required",
+  "reason": "China is absent from the official 175-row e-Tourist eligible list; regular tourist visas resumed at Indian missions in China on 24 July 2025, so a consular visa is required.",
+  "source": "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf",
+  "date": "2026-12-07"
  },
  "SG:NP": {
   "status": "visa on arrival",
@@ -2911,9 +2910,9 @@
   "status": "visa free",
   "reason": "China was added to Brazil’s visa-exemption on a temporary reciprocity basis from 11 May 2026 (QGRV code 2); the dataset predates it.",
   "source": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos/qgrv-simples-port-07out26.pdf",
-  "date": "2026-10-25",
+  "date": "2026-12-07",
   "days": 30,
-  "valid_until": "2026-12-31"
+  "valid_until": "2028-12-31"
  },
  "AU:TR": {
   "status": "visa free",
@@ -17751,10 +17750,11 @@
   "date": "2026-10-29"
  },
  "LS:ZA": {
-  "status": "visa required",
-  "reason": "This passport is not on South Africa's exemption list (Department of Home Affairs, 9 December 2025): a visitor's visa must be held before travel — there is no visa on arrival. The seed dataset's visa free (30 days) value is incorrect.",
-  "source": "https://www.gov.za/services/temporary-residence/visa",
-  "date": "2026-10-29"
+  "status": "visa free",
+  "reason": "The DHA exemption schedule lists Lesotho ordinary passports as visa-exempt for 90 days (diplomatic/official 30 days), so the current visa-required value is wrong.",
+  "source": "https://www.dha.gov.za/index.php/immigration-services/exempt-countries",
+  "date": "2026-12-07",
+  "days": 90
  },
  "MA:ZA": {
   "status": "visa required",
@@ -17812,11 +17812,10 @@
   "date": "2026-10-29"
  },
  "PS:ZA": {
-  "status": "visa free",
-  "days": 90,
-  "reason": "South Africa's Department of Home Affairs exemption list (issued 9 December 2025) exempts this passport for 90 days. The seed dataset's visa required value is not followed.",
-  "source": "https://dirco.gov.za/uk/visa-countries-waivers/",
-  "date": "2026-10-29"
+  "status": "visa required",
+  "reason": "Home Affairs withdrew the 90-day visa exemption for Palestinian ordinary passport holders on 6 December 2025, which is why Palestine is absent from the DHA exemption list issued 9 December 2025.",
+  "source": "https://www.gov.za/news/media-statements/home-affairs-withdraws-90-day-visa-exemption-following-abuse-palestinian",
+  "date": "2026-12-07"
  },
  "SC:ZA": {
   "status": "visa free",
