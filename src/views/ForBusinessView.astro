@@ -44,6 +44,7 @@ const breadcrumbLd = {
   <p class="lede">
     {T('fb_lede', { pairs: pairFmt })}
   </p>
+  <p class="fb-trust">{T('fb_trust', { pairs: pairFmt, verified: verifiedFmt, changes: changeCount })}</p>
 
   <h2>{T('fb_cover_h2')}</h2>
   <ul class="fb-list">
@@ -86,6 +87,114 @@ const breadcrumbLd = {
   <p>
     {T('fb_same_p2')}
   </p>
+
+  <h2>{T('fb_plans_h2')}</h2>
+  <p>
+    {T('fb_plans_intro')}
+  </p>
+  <div class="fb-plans">
+    <div class="fb-card fb-plan">
+      <h3>Free</h3>
+      <p class="fb-price">$0<span>{T('fb_plan_per_month')}</span></p>
+      <ul>
+        <li>{T('fb_plan_lookups_300')}</li>
+        <li>{T('fb_plan_all_passports')}</li>
+        <li>{T('fb_plan_daily')}</li>
+        <li>{T('fb_plan_accuracy')}</li>
+        <li>{T('fb_plan_credit')}</li>
+      </ul>
+      <a class="btn fb-plan-cta" href="#fb-form">{T('fb_plan_cta')}</a>
+    </div>
+    <div class="fb-card fb-plan">
+      <h3>Starter</h3>
+      <p class="fb-price">$29<span>{T('fb_plan_per_month')}</span></p>
+      <ul>
+        <li>{T('fb_plan_lookups_5k')}</li>
+        <li>{T('fb_plan_all_passports')}</li>
+        <li>{T('fb_plan_daily')}</li>
+        <li>{T('fb_plan_accuracy')}</li>
+        <li>{T('fb_plan_credit')}</li>
+      </ul>
+      <a class="btn fb-plan-cta" href="#fb-form">{T('fb_plan_cta')}</a>
+    </div>
+    <div class="fb-card fb-plan">
+      <h3>Growth</h3>
+      <p class="fb-price">$79<span>{T('fb_plan_per_month')}</span></p>
+      <ul>
+        <li>{T('fb_plan_lookups_25k')}</li>
+        <li>{T('fb_plan_all_passports')}</li>
+        <li>{T('fb_plan_daily')}</li>
+        <li>{T('fb_plan_accuracy')}</li>
+        <li>{T('fb_plan_alerts')}</li>
+        <li>{T('fb_plan_credit')}</li>
+      </ul>
+      <a class="btn fb-plan-cta" href="#fb-form">{T('fb_plan_cta')}</a>
+    </div>
+    <div class="fb-card fb-plan">
+      <h3>Pro</h3>
+      <p class="fb-price">$199<span>{T('fb_plan_per_month')}</span></p>
+      <ul>
+        <li>{T('fb_plan_lookups_100k')}</li>
+        <li>{T('fb_plan_all_passports')}</li>
+        <li>{T('fb_plan_daily')}</li>
+        <li>{T('fb_plan_accuracy')}</li>
+        <li>{T('fb_plan_alerts')}</li>
+        <li>{T('fb_plan_no_credit')}</li>
+      </ul>
+      <a class="btn fb-plan-cta" href="#fb-form">{T('fb_plan_cta')}</a>
+    </div>
+    <div class="fb-card fb-plan">
+      <h3>{T('fb_plan_custom_name')}</h3>
+      <p class="fb-price fb-price-talk">{T('fb_plan_custom_price')}</p>
+      <p class="fb-plan-desc">{T('fb_plan_custom_desc')}</p>
+      <a class="btn fb-plan-cta" href="#fb-form">{T('fb_plan_cta')}</a>
+    </div>
+  </div>
+  <p class="muted small">{T('fb_plan_annual')}</p>
+
+  <h2>{T('fb_why_h2')}</h2>
+  <div class="fb-cards">
+    <div class="fb-card">
+      <h3>{T('fb_why1_h')}</h3>
+      <p>{T('fb_why1_p')}</p>
+    </div>
+    <div class="fb-card">
+      <h3>{T('fb_why2_h')}</h3>
+      <p>{T('fb_why2_p')}</p>
+    </div>
+    <div class="fb-card">
+      <h3>{T('fb_why3_h')}</h3>
+      <p>{T('fb_why3_p')}</p>
+    </div>
+  </div>
+
+  <h2>{T('fb_example_h2')}</h2>
+  <p>{T('fb_example_p')}</p>
+  <pre class="fb-code">{`{
+  "passport": "US",
+  "destination": "IN",
+  "status": "e_visa",
+  "max_stay_days": 180,
+  "valid_until": null,
+  "conditions": [],
+  "passport_validity": null,
+  "official_source": "Bureau of Immigration — e-Tourist Visa fee schedule (04 December 2026)",
+  "official_source_url": "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf",
+  "verified_at": "2026-12-07",
+  "apply_url": "https://indianvisaonline.gov.in"
+}`}</pre>
+
+  <h2>{T('fb_faq_h2')}</h2>
+  <h3>{T('fb_faq1_q')}</h3>
+  <p>{T('fb_faq1_a')}</p>
+  <h3>{T('fb_faq2_q')}</h3>
+  <p>{T('fb_faq2_a', { pairs: pairFmt })}</p>
+  <h3>{T('fb_faq3_q')}</h3>
+  <p>{T('fb_faq3_a')}</p>
+  <h3>{T('fb_faq4_q')}</h3>
+  <p>{T('fb_faq4_a')}</p>
+  <h3>{T('fb_faq5_q')}</h3>
+  <p>{T('fb_faq5_a')}</p>
 
   <h2>{T('fb_ask_h2')}</h2>
   <p>
@@ -174,6 +283,11 @@ const breadcrumbLd = {
   </script>
 
   <style>
+    .fb-trust { color: var(--muted); font-size: 14.5px; margin: 6px 0 0; }
+    .fb-code {
+      background: var(--soft); border: 1px solid var(--line); border-radius: 14px;
+      padding: 16px 18px; overflow-x: auto; font-size: 13.5px; line-height: 1.55;
+    }
     .fb-list { display: grid; gap: 10px; margin: 0 0 8px; padding-left: 20px; }
     .fb-list li { line-height: 1.55; }
     .fb-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 14px 0 6px; }
@@ -184,6 +298,18 @@ const breadcrumbLd = {
     }
     .fb-card h3 { margin: 0 0 8px; font-size: 17px; }
     .fb-card p { margin: 0; line-height: 1.55; }
+    .fb-plans { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin: 14px 0 6px; }
+    @media (max-width: 1100px) { .fb-plans { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 820px) { .fb-plans { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .fb-plans { grid-template-columns: 1fr; } }
+    .fb-plan { display: flex; flex-direction: column; }
+    .fb-price { font-size: 30px; font-weight: 700; color: var(--ink); margin: 2px 0 10px; }
+    .fb-price span { font-size: 15px; font-weight: 500; color: var(--muted); }
+    .fb-price-talk { font-size: 22px; padding-top: 6px; }
+    .fb-plan ul { margin: 0 0 14px; padding-left: 18px; display: grid; gap: 6px; }
+    .fb-plan li { line-height: 1.5; }
+    .fb-plan-desc { margin: 0 0 14px; }
+    .fb-plan-cta { margin-top: auto; text-align: center; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
     .fb-form {
       display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
       background: var(--soft); border: 1px solid var(--line); border-radius: 14px;

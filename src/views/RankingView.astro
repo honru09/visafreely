@@ -76,7 +76,6 @@ const datasetLd = {
   dateModified: latestVerified,
   distribution: [
     { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: 'https://visafreely.com/data/visa-requirements.csv' },
-    { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: 'https://visafreely.com/data/visa-requirements-verified.csv' },
   ],
 };
 const breadcrumbLd = {
@@ -163,7 +162,6 @@ const breadcrumbLd = {
   <p class="rank-data-lede">{T('rank_data_p')}</p>
   <p class="rank-data-btns">
     <a class="dl-btn" href="/data/visa-requirements.csv" download>{T('rank_data_all_btn', { routes: totalRoutesFmt })}</a>
-    <a class="dl-btn" href="/data/visa-requirements-verified.csv" download>{T('rank_data_verified_btn')}</a>
   </p>
   <p class="muted small">{T('rank_data_license', { date: latestVerified })}</p>
 
