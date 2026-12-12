@@ -60055,5 +60055,62 @@
   "source": "https://www.mfa.tj/en/main/view/16589/the-signing-ceremony-of-the-agreement-on-the-exemption-of-visa-requirements-between-tajikistan-and-the-commonwealth-of-dominica",
   "date": "2026-12-03",
   "days": 90
+ },
+ "AD:RW": {
+  "status": "visa on arrival",
+  "days": 30,
+  "reason": "DIFFERS from dataset F/30: DGIE grants citizens of all countries a visa on arrival; African Union/Commonwealth/La Francophonie members (Andorra is a La Francophonie member) get it fee-waived for a 30-day visit. It is a free visa issued on arrival, not visa-free entry, so status A.",
+  "source": "https://www.migration.gov.rw/visa-on-arrival",
+  "date": "2026-12-12"
+ },
+ "AO:TZ": {
+  "status": "visa free",
+  "reason": "DIFFERS from dataset A/null: Angola is on Tanzania Immigration's current visa-free list (SADC; Sept 2026 Visa Guidelines as checked 5 Dec 2026 by secondary trackers against immigration.go.tz). Official source does not state a stay length for the visa-free list, so days null.",
+  "source": "https://visa.immigration.go.tz",
+  "date": "2026-12-12"
+ },
+ "AZ:KG": {
+  "status": "visa free",
+  "reason": "DIFFERS on days: MFA exempt list says 'Azerbaijan (for the whole period of stay)' — no day cap stated, so days null rather than dataset 30. Status F matches. Note secondary sources citing 2026 Cabinet Resolution No. 855 give rolling-window caps for some cohorts; treaty-country treatment (AZ/GE/TJ/MD/MY) is stated to be unaffected.",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/alayziya",
+  "date": "2026-12-12"
+ },
+ "DO:LB": {
+  "status": "visa required",
+  "reason": "DIFFERS from dataset A/30: Dominican Republic is NOT in the Second Article free one-month visa-on-arrival list on the current General Security page (older reproduced lists included it), nor in the Eighth Article conditional list; unlisted nationalities need prior General Security authorisation / embassy visa, so status R.",
+  "source": "https://www.general-security.gov.lb/en/posts/38",
+  "date": "2026-12-12"
+ },
+ "GE:KG": {
+  "status": "visa free",
+  "reason": "DIFFERS on days: MFA exempt list says 'Georgia (for the whole period of stay)' — no 360-day cap stated, so days null rather than dataset 360. Status F matches.",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/alayziya",
+  "date": "2026-12-12"
+ },
+ "KP:LK": {
+  "status": "visa required",
+  "reason": "Differs from dataset N: North Koreans are not banned. On-arrival visa is unavailable and ETA cannot be applied for independently; they must apply through the Department of Immigration and Emigration in Colombo via a Sri Lankan representative/sponsor (visa required in advance).",
+  "source": "https://srilankaembassy.at/wp-content/uploads/2024/09/VISA-NOTICE-UPDATE-Restoration-of-ETA.pdf",
+  "date": "2026-12-12"
+ },
+ "MY:KG": {
+  "status": "visa free",
+  "days": 30,
+  "reason": "DIFFERS on days: MFA exempt list says 'Malaysia (up to 30 days)', not dataset 90. Status F matches.",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/alayziya",
+  "date": "2026-12-12"
+ },
+ "SO:BI": {
+  "status": "visa free",
+  "days": 180,
+  "reason": "Differs from dataset A/30: Somalia became a full EAC Partner State on 4 Mar 2024, and Burundi's MFA grants citizens of EAC member countries a free EAC access visa valid 1 to 6 months, recorded as F/180 consistent with KE:BI and TZ:BI in the dataset.",
+  "source": "https://www.mae.gov.bi/en/free-visa/",
+  "date": "2026-12-12"
+ },
+ "VU:GE": {
+  "status": "visa required",
+  "reason": "Differs from dataset E: Vanuatu is not on the Ordinance No. 255 visa-free list and not among the 32 e-Visa-eligible nationalities on the official evisa.gov.ge portal, so a consular visa is required (entry without a visa only with a qualifying third-country visa/residence permit under Ordinance No. 256).",
+  "source": "https://gc-pfiles.mfa.gov.ge/DocFiles//2026/10/29/LegalAct/36/ee578457-0c45-47e0-ba36-8b67c90e3932.pdf",
+  "date": "2026-12-12"
  }
 }

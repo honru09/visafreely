@@ -234587,5 +234587,227 @@
   "source": "https://www.gov.kz/org/mfa/press/article/details/6764?lang=en",
   "source_name": "Ministry of Foreign Affairs of the Republic of Kazakhstan — Visa regime for foreign citizens",
   "note": "Taiwan is not listed on the MFA visa-regime table (no visa-free or visa-on-arrival entry) and is not on the e-Visa Annex 1 list of 105 states; no official source supports e-visa eligibility; status set to visa required."
+ },
+ "AD:MY": {
+  "date": "2026-12-12",
+  "source": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+  "source_name": "Malaysian Immigration Department — Visa Requirement by Country",
+  "note": "Andorra is not on the official list of countries required to apply for a visa; 30-day social visit pass band. Matches dataset F/30."
+ },
+ "AD:RW": {
+  "date": "2026-12-12",
+  "source": "https://www.migration.gov.rw/visa-on-arrival",
+  "source_name": "Rwanda Directorate General of Immigration and Emigration — Visa on arrival",
+  "note": "DIFFERS from dataset F/30: DGIE grants citizens of all countries a visa on arrival; African Union/Commonwealth/La Francophonie members (Andorra is a La Francophonie member) get it fee-waived for a 30-day visit. It is a free visa issued on arrival, not visa-free entry, so status A."
+ },
+ "AE:SS": {
+  "date": "2026-12-12",
+  "source": "https://www.evisa.gov.ss/eligibility",
+  "source_name": "South Sudan Ministry of Interior, Department of E-Visa and Immigration Service — eVisa portal",
+  "note": "UAE nationals are not on any South Sudan exemption/VOA list and apply through the official eVisa portal (PDF visa before travel). Portal does not publish a per-nationality stay length; 90 days kept from dataset (3-month tourist cap). Matches dataset E/90."
+ },
+ "AO:TZ": {
+  "date": "2026-12-12",
+  "source": "https://visa.immigration.go.tz",
+  "source_name": "Tanzania Immigration Services — official eVisa portal (countries whose citizens do not require visa on entry)",
+  "note": "DIFFERS from dataset A/null: Angola is on Tanzania Immigration's current visa-free list (SADC; Sept 2026 Visa Guidelines as checked 5 Dec 2026 by secondary trackers against immigration.go.tz). Official source does not state a stay length for the visa-free list, so days null."
+ },
+ "AZ:KG": {
+  "date": "2026-12-12",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/alayziya",
+  "source_name": "Ministry of Foreign Affairs of the Kyrgyz Republic — Visa issues",
+  "note": "DIFFERS on days: MFA exempt list says 'Azerbaijan (for the whole period of stay)' — no day cap stated, so days null rather than dataset 30. Status F matches. Note secondary sources citing 2026 Cabinet Resolution No. 855 give rolling-window caps for some cohorts; treaty-country treatment (AZ/GE/TJ/MD/MY) is stated to be unaffected."
+ },
+ "CI:MA": {
+  "date": "2026-12-12",
+  "source": "https://api.acces-maroc.ma/api/api/referentiel/nationalite/en",
+  "source_name": "Kingdom of Morocco, Ministry of Foreign Affairs — Acces Maroc portal (official API / eligibility questionnaire)",
+  "note": "Official portal data for CIV shows visa required (Autorisation: no); the acces-maroc.ma eligibility questionnaire directs ordinary Ivorian passport holders to request a Moroccan visa (consular, or eVisa only if holding a qualifying residence permit/visa). The older consulat.ma exempt list still naming Côte d'Ivoire predates the 1 Sep 2024 suspension. Matches dataset R/null."
+ },
+ "DO:LB": {
+  "date": "2026-12-12",
+  "source": "https://www.general-security.gov.lb/en/posts/38",
+  "source_name": "Lebanese General Directorate of General Security — The list of countries that have the right to a Lebanese visa",
+  "note": "DIFFERS from dataset A/30: Dominican Republic is NOT in the Second Article free one-month visa-on-arrival list on the current General Security page (older reproduced lists included it), nor in the Eighth Article conditional list; unlisted nationalities need prior General Security authorisation / embassy visa, so status R."
+ },
+ "DO:MY": {
+  "date": "2026-12-12",
+  "source": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+  "source_name": "Malaysian Immigration Department — Visa Requirement by Country",
+  "note": "Dominican Republic not on visa-required list; official table row shows WITHOUT VISA 30 DAYS. Matches dataset F/30."
+ },
+ "EG:LY": {
+  "date": "2026-12-12",
+  "source": "https://evisa.gov.ly/visa-types",
+  "source_name": "Libya E-Visa official portal — visa types and requirements (Passports, Nationality and Foreigners Affairs Authority)",
+  "note": "Matches dataset R. Egyptians generally need a visa arranged in advance (tourist e-Visa route requires a registered Libyan sponsor/tourism company); conditional visa-free entry is reported only for Egyptian women and males under 18 or over 45, so ordinary adult male travellers remain visa-required."
+ },
+ "FM:MY": {
+  "date": "2026-12-12",
+  "source": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+  "source_name": "Malaysian Immigration Department — Visa Requirement by Country",
+  "note": "Micronesia not on visa-required list; 30-day social visit pass band. Matches dataset F/30."
+ },
+ "GE:KG": {
+  "date": "2026-12-12",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/alayziya",
+  "source_name": "Ministry of Foreign Affairs of the Kyrgyz Republic — Visa issues",
+  "note": "DIFFERS on days: MFA exempt list says 'Georgia (for the whole period of stay)' — no 360-day cap stated, so days null rather than dataset 360. Status F matches."
+ },
+ "KP:LK": {
+  "date": "2026-12-12",
+  "source": "https://srilankaembassy.at/wp-content/uploads/2024/09/VISA-NOTICE-UPDATE-Restoration-of-ETA.pdf",
+  "source_name": "Embassy of Sri Lanka in Vienna — Special Notice: Restoration of ETA Online Visa Application System (27 Sep 2024)",
+  "note": "Differs from dataset N: North Koreans are not banned. On-arrival visa is unavailable and ETA cannot be applied for independently; they must apply through the Department of Immigration and Emigration in Colombo via a Sri Lankan representative/sponsor (visa required in advance)."
+ },
+ "KZ:LB": {
+  "date": "2026-12-12",
+  "source": "https://www.general-security.gov.lb/en/posts/38",
+  "source_name": "Lebanese General Directorate of General Security — The list of countries that have the right to a Lebanese visa",
+  "note": "Kazakhstan ordinary passports are not in the Second/Eighth Article visa-on-arrival lists; only Kazakh diplomatic/service passport holders get free direct entry (Third Article, 1 month within 180 days). Ordinary passport = prior authorisation/embassy visa. Matches dataset R/null."
+ },
+ "LY:EG": {
+  "date": "2026-12-12",
+  "source": "https://visa2egypt.gov.eg/eVisa/FAQ",
+  "source_name": "Egypt e-Visa Portal (Ministry of Interior) — FAQ & eligible nationalities",
+  "note": "Matches dataset R. Libya is not on the official Egypt e-Visa eligible-nationalities list; Libyan men aged roughly 16-60 require prior security approval/consular visa, while conditional visa-free entry is reported for Libyan women and men under 18 or over 45."
+ },
+ "MD:KG": {
+  "date": "2026-12-12",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/alayziya",
+  "source_name": "Ministry of Foreign Affairs of the Kyrgyz Republic — Visa issues",
+  "note": "MFA exempt list: 'Moldova (for the whole period of stay)'. Matches dataset F/null."
+ },
+ "ME:BW": {
+  "date": "2026-12-12",
+  "source": "https://evisa.gov.bw/#/needvisa",
+  "source_name": "Botswana e-Visa portal — Do I need a visa (Department of Immigration and Citizenship)",
+  "note": "Matches dataset E. Montenegro is on Botswana's visa-required list and must apply via the official eVisa portal before travel (tourist e-Visa up to 1 month single entry / 3 months multiple; visitor visa up to 3 months), so days left null."
+ },
+ "MH:MY": {
+  "date": "2026-12-12",
+  "source": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+  "source_name": "Malaysian Immigration Department — Visa Requirement by Country",
+  "note": "Marshall Islands not on visa-required list; 30-day social visit pass band. Matches dataset F/30."
+ },
+ "MO:BW": {
+  "date": "2026-12-12",
+  "source": "https://evisa.gov.bw/#/needvisa",
+  "source_name": "Botswana e-Visa portal — Do I need a visa (Department of Immigration and Citizenship)",
+  "note": "Matches dataset E. Macao is on Botswana's visa-required/eVisa list (unlike Hong Kong, which is visa-exempt) and must apply via the official eVisa portal before travel, so days left null."
+ },
+ "MY:KG": {
+  "date": "2026-12-12",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/alayziya",
+  "source_name": "Ministry of Foreign Affairs of the Kyrgyz Republic — Visa issues",
+  "note": "DIFFERS on days: MFA exempt list says 'Malaysia (up to 30 days)', not dataset 90. Status F matches."
+ },
+ "PS:BW": {
+  "date": "2026-12-12",
+  "source": "https://evisa.gov.bw/#/needvisa",
+  "source_name": "Botswana e-Visa portal — Do I need a visa (Department of Immigration and Citizenship)",
+  "note": "Matches dataset E. Palestine is named on Botswana's visa-required/eVisa list and must apply via the official eVisa portal before travel, so days left null."
+ },
+ "PS:GE": {
+  "date": "2026-12-12",
+  "source": "https://gc-pfiles.mfa.gov.ge/DocFiles//2026/10/29/LegalAct/36/ee578457-0c45-47e0-ba36-8b67c90e3932.pdf",
+  "source_name": "Government of Georgia Ordinance No. 255 — List of Countries Whose Citizens May Enter Georgia without a Visa (published by MFA of Georgia)",
+  "note": "Matches dataset R. Palestine is not on the Ordinance No. 255 visa-free list and not among Georgia's e-Visa-eligible nationalities, so a consular visa is required (entry without a visa only with a qualifying third-country visa/residence permit under Ordinance No. 256)."
+ },
+ "PS:UZ": {
+  "date": "2026-12-12",
+  "source": "https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi",
+  "source_name": "Ministry of Foreign Affairs of Uzbekistan — Visa to the Republic of Uzbekistan (gov.uz)",
+  "note": "Matches dataset R. Palestine is on neither the MFA visa-free list nor the Annex 1 e-visa-eligible list, so a consular visa with MFA-approved invitation is required."
+ },
+ "PW:MY": {
+  "date": "2026-12-12",
+  "source": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+  "source_name": "Malaysian Immigration Department — Visa Requirement by Country",
+  "note": "Palau not on visa-required list; 30-day social visit pass band. Matches dataset F/30."
+ },
+ "SO:BI": {
+  "date": "2026-12-12",
+  "source": "https://www.mae.gov.bi/en/free-visa/",
+  "source_name": "Ministry of Foreign Affairs of Burundi — Free Visa: East African Community (EAC) access visa",
+  "note": "Differs from dataset A/30: Somalia became a full EAC Partner State on 4 Mar 2024, and Burundi's MFA grants citizens of EAC member countries a free EAC access visa valid 1 to 6 months, recorded as F/180 consistent with KE:BI and TZ:BI in the dataset."
+ },
+ "SS:MY": {
+  "date": "2026-12-12",
+  "source": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+  "source_name": "Malaysian Immigration Department — Visa Requirement by Country",
+  "note": "South Sudan not on visa-required list (Sudan is in the 90-day band, South Sudan in the 30-day band). Matches dataset F/30."
+ },
+ "TJ:KG": {
+  "date": "2026-12-12",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/alayziya",
+  "source_name": "Ministry of Foreign Affairs of the Kyrgyz Republic — Visa issues",
+  "note": "MFA exempt list: 'Tajikistan (for the whole period of stay)'. Matches dataset F/null."
+ },
+ "TL:BW": {
+  "date": "2026-12-12",
+  "source": "https://evisa.gov.bw/#/needvisa",
+  "source_name": "Botswana e-Visa portal — Do I need a visa (Department of Immigration and Citizenship)",
+  "note": "Matches dataset E. Timor-Leste is on Botswana's visa-required/eVisa list and must apply via the official eVisa portal before travel, so days left null."
+ },
+ "TL:MY": {
+  "date": "2026-12-12",
+  "source": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+  "source_name": "Malaysian Immigration Department — Visa Requirement by Country",
+  "note": "Timor-Leste not on visa-required list; 30-day social visit pass band (ASEAN). Matches dataset F/30."
+ },
+ "TR:LY": {
+  "date": "2026-12-12",
+  "source": "https://evisa.gov.ly/visa-types",
+  "source_name": "Libya E-Visa official portal — visa types and requirements (Passports, Nationality and Foreigners Affairs Authority)",
+  "note": "Matches dataset E. Tourist visa is open for online application via the official portal with a registered Libyan sponsor/tourism company; conditional visa-free entry is reported only for Turkish nationals under 16 or over 55. Official portal does not state a maximum stay, so days left null (30 days commonly reported)."
+ },
+ "TW:BW": {
+  "date": "2026-12-12",
+  "source": "https://evisa.gov.bw/#/needvisa",
+  "source_name": "Botswana e-Visa portal — Do I need a visa (Department of Immigration and Citizenship)",
+  "note": "Matches dataset E. Taiwan is named on Botswana's visa-required/eVisa list and must apply via the official eVisa portal before travel, so days left null."
+ },
+ "TW:KG": {
+  "date": "2026-12-12",
+  "source": "https://mfa.gov.kg/en/menyu---inostrannoe/konsulduk-maseleler/viza-maseleleri/alayziya",
+  "source_name": "Ministry of Foreign Affairs of the Kyrgyz Republic — Visa issues (Electronic visa system)",
+  "note": "Taiwan is not on the MFA visa-exempt list; MFA states the e-Visa system (evisa.e-gov.kg) allows citizens of all foreign countries to obtain tourist/business e-visas. Taiwan passport holders must select 'China' in the e-Visa application. Matches dataset E/null."
+ },
+ "TW:TM": {
+  "date": "2026-12-12",
+  "source": "https://usa.tmembassy.gov.tm/en/consular-services/visa",
+  "source_name": "Embassy of Turkmenistan in Washington — Requirements for the issuance of a visa",
+  "note": "Matches dataset R. All foreign visitors need a visa against a letter of invitation certified by the State Migration Service, issued at an embassy or on arrival at Ashgabat airport with the certified invitation. A Turkmen e-Visa system launched 1 Oct 2026 but eligible nationalities are not published, so Taiwan eligibility is unconfirmed."
+ },
+ "TW:UZ": {
+  "date": "2026-12-12",
+  "source": "https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi",
+  "source_name": "Ministry of Foreign Affairs of Uzbekistan — Visa to the Republic of Uzbekistan (gov.uz)",
+  "note": "Matches dataset R. Taiwan is on neither the MFA visa-free list (China including Hong Kong and Macao SARs is listed, Taiwan is not) nor the Annex 1 e-visa-eligible list, so a consular visa with MFA-approved invitation is required; with no Uzbek mission in Taiwan it may be collected on arrival at Tashkent with the approved invitation."
+ },
+ "VU:GE": {
+  "date": "2026-12-12",
+  "source": "https://gc-pfiles.mfa.gov.ge/DocFiles//2026/10/29/LegalAct/36/ee578457-0c45-47e0-ba36-8b67c90e3932.pdf",
+  "source_name": "Government of Georgia Ordinance No. 255 — List of Countries Whose Citizens May Enter Georgia without a Visa (published by MFA of Georgia)",
+  "note": "Differs from dataset E: Vanuatu is not on the Ordinance No. 255 visa-free list and not among the 32 e-Visa-eligible nationalities on the official evisa.gov.ge portal, so a consular visa is required (entry without a visa only with a qualifying third-country visa/residence permit under Ordinance No. 256)."
+ },
+ "XK:BW": {
+  "date": "2026-12-12",
+  "source": "https://evisa.gov.bw/#/needvisa",
+  "source_name": "Botswana e-Visa portal — Do I need a visa (Department of Immigration and Citizenship)",
+  "note": "Matches dataset R. Kosovo appears on neither Botswana's visa-exempt list nor its 94-nationality eVisa list, so a visa must be arranged before travel through an embassy/immigration office rather than the eVisa portal."
+ },
+ "XK:IN": {
+  "date": "2026-12-12",
+  "source": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+  "source_name": "Indian Visa Online e-Visa portal (Bureau of Immigration, Ministry of Home Affairs) — e-Visa eligible countries/regions",
+  "note": "Matches dataset R. Kosovo is not on India's official e-Visa eligible countries/regions list and has no visa-on-arrival facility, so a regular visa from an Indian mission is required."
+ },
+ "XK:QA": {
+  "date": "2026-12-12",
+  "source": "https://visitqatar.com/intl-en/plan-your-trip/visas",
+  "source_name": "Visit Qatar (Qatar Tourism) — Visas / Hayya e-Visa",
+  "note": "Matches dataset E. Kosovo is not on Qatar's visa-free-on-arrival list; the Qatar tourist visa is available to nationals of all non-GCC countries via the official Hayya platform (Tourist Visa A1, QAR 100), so days left null as the official page does not state a stay for this route."
  }
 }
