@@ -816,5 +816,13 @@
   "pv_cr3_h3": "ソースコード",
   "pv_cr3_p": "このサイトのソースコードリポジトリ（GitHub）はプロプライエタリなコードであり、© VisaFreely / WANG XINGRUN に帰属します。コードが見えることは、使用、コピー、再配布のライセンスを意味しません。",
   "fb_plan_lookups_300": "月300回まで照会可能",
-  "fb_plan_annual": "年払いなら有料プランすべて2か月分無料。"
+  "fb_plan_annual": "年払いなら有料プランすべて2か月分無料。",
+  "hub_airalo_title": "{name}のeSIMデータ",
+  "hub_airalo_sub": "Airalo — 現地・地域eSIM、到着してすぐデータ通信",
+  "hub_genki_title": "{name}向けノマド健康保険",
+  "hub_genki_sub": "Genki — ノマド向け月額保険。Travelerは1請求あたり€50の免責あり",
+  "hubp_ins_title": "旅行向け旅行保険",
+  "hubp_ins_sub": "SafetyWing — 日額・月額の旅行医療保険",
+  "hubp_esim_title": "旅行向けeSIMデータ",
+  "hubp_esim_sub": "Airalo — 現地・地域eSIM、到着してすぐデータ通信"
 }

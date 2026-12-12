@@ -816,5 +816,13 @@
   "pv_cr3_h3": "소스 코드",
   "pv_cr3_p": "이 사이트의 소스 코드 저장소(GitHub)는 독점 코드이며 © VisaFreely / WANG XINGRUN의 저작물입니다. 코드가 보인다고 해서 사용, 복사, 재배포 라이선스가 주어지는 것은 아닙니다.",
   "fb_plan_lookups_300": "월 최대 300회 조회",
-  "fb_plan_annual": "연간 결제 시 모든 유료 플랜 2개월 무료."
+  "fb_plan_annual": "연간 결제 시 모든 유료 플랜 2개월 무료.",
+  "hub_airalo_title": "{name} eSIM 데이터",
+  "hub_airalo_sub": "Airalo — 현지·지역 eSIM, 도착 즉시 데이터 사용",
+  "hub_genki_title": "{name} 노마드 건강보험",
+  "hub_genki_sub": "Genki — 노마드 월 보험. Traveler는 청구당 €50 자기부담금 있음",
+  "hubp_ins_title": "여행을 위한 여행자보험",
+  "hubp_ins_sub": "SafetyWing — 일 단위·월 단위 여행 의료보험",
+  "hubp_esim_title": "여행을 위한 eSIM 데이터",
+  "hubp_esim_sub": "Airalo — 현지·지역 eSIM, 도착 즉시 데이터 사용"
 }

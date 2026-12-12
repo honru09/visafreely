@@ -816,5 +816,13 @@
   "pv_cr3_h3": "原始碼",
   "pv_cr3_p": "本站原始碼倉庫（GitHub）為專有程式碼，© VisaFreely / WANG XINGRUN。程式碼可見不等於授權使用、複製或再散布。",
   "fb_plan_lookups_300": "每月最多 300 次查詢",
-  "fb_plan_annual": "年付任意付費檔，送兩個月。"
+  "fb_plan_annual": "年付任意付費檔，送兩個月。",
+  "hub_airalo_title": "{name}的 eSIM 流量",
+  "hub_airalo_sub": "Airalo — 本地與區域 eSIM，落地就有網",
+  "hub_genki_title": "{name}數位遊牧健康保險",
+  "hub_genki_sub": "Genki — 遊牧月付保險；Traveler 每單理賠有 €50 自付額",
+  "hubp_ins_title": "出行旅遊保險",
+  "hubp_ins_sub": "SafetyWing — 旅遊醫療保險，按天或按月計價",
+  "hubp_esim_title": "出行 eSIM 流量",
+  "hubp_esim_sub": "Airalo — 本地與區域 eSIM，落地就有網"
 }

@@ -816,5 +816,13 @@
   "pv_cr3_h3": "源代码",
   "pv_cr3_p": "本站源代码仓库（GitHub）为专有代码，© VisaFreely / WANG XINGRUN。代码可见不等于授权使用、复制或再分发。",
   "fb_plan_lookups_300": "每月最多 300 次查询",
-  "fb_plan_annual": "年付任意付费档，送两个月。"
+  "fb_plan_annual": "年付任意付费档，送两个月。",
+  "hub_airalo_title": "{name}的 eSIM 流量",
+  "hub_airalo_sub": "Airalo — 本地与区域 eSIM，落地就有网",
+  "hub_genki_title": "{name}数字游民健康保险",
+  "hub_genki_sub": "Genki — 游民月付保险；Traveler 每单理赔有 €50 免赔额",
+  "hubp_ins_title": "出行旅行保险",
+  "hubp_ins_sub": "SafetyWing — 旅行医疗保险，按天或按月计价",
+  "hubp_esim_title": "出行 eSIM 流量",
+  "hubp_esim_sub": "Airalo — 本地与区域 eSIM，落地就有网"
 }
