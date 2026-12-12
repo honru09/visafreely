@@ -824,5 +824,9 @@
   "hubp_ins_title": "ประกันเดินทางสำหรับทริปของคุณ",
   "hubp_ins_sub": "SafetyWing — ประกันสุขภาพการเดินทาง คิดรายวันหรือรายเดือน",
   "hubp_esim_title": "ข้อมูล eSIM สำหรับทริปของคุณ",
-  "hubp_esim_sub": "Airalo — eSIM ท้องถิ่นและภูมิภาค ลงเครื่องแล้วใช้เน็ตได้เลย"
+  "hubp_esim_sub": "Airalo — eSIM ท้องถิ่นและภูมิภาค ลงเครื่องแล้วใช้เน็ตได้เลย",
+  "hub_klook_title": "โรงแรมและกิจกรรมใน{name}",
+  "hub_klook_sub": "Klook — ที่พัก ทัวร์ และตั๋วเข้าชม จองครบในที่เดียว",
+  "hub_rentacar_title": "เช่ารถใน{name}",
+  "hub_rentacar_sub": "GetRentacar — เปรียบเทียบรถเช่าท้องถิ่น จองออนไลน์"
 }

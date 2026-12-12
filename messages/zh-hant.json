@@ -824,5 +824,9 @@
   "hubp_ins_title": "出行旅遊保險",
   "hubp_ins_sub": "SafetyWing — 旅遊醫療保險，按天或按月計價",
   "hubp_esim_title": "出行 eSIM 流量",
-  "hubp_esim_sub": "Airalo — 本地與區域 eSIM，落地就有網"
+  "hubp_esim_sub": "Airalo — 本地與區域 eSIM，落地就有網",
+  "hub_klook_title": "{name}酒店與活動",
+  "hub_klook_sub": "Klook — 住宿、玩樂與門票一站預訂",
+  "hub_rentacar_title": "{name}租車",
+  "hub_rentacar_sub": "GetRentacar — 比較當地租車報價，線上預訂"
 }

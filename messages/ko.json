@@ -824,5 +824,9 @@
   "hubp_ins_title": "여행을 위한 여행자보험",
   "hubp_ins_sub": "SafetyWing — 일 단위·월 단위 여행 의료보험",
   "hubp_esim_title": "여행을 위한 eSIM 데이터",
-  "hubp_esim_sub": "Airalo — 현지·지역 eSIM, 도착 즉시 데이터 사용"
+  "hubp_esim_sub": "Airalo — 현지·지역 eSIM, 도착 즉시 데이터 사용",
+  "hub_klook_title": "{name} 호텔·액티비티",
+  "hub_klook_sub": "Klook — 숙소·투어·입장권을 한 번에 예약",
+  "hub_rentacar_title": "{name} 렌터카",
+  "hub_rentacar_sub": "GetRentacar — 현지 렌터카 비교하고 온라인 예약"
 }

@@ -824,5 +824,9 @@
   "hubp_ins_title": "旅行向け旅行保険",
   "hubp_ins_sub": "SafetyWing — 日額・月額の旅行医療保険",
   "hubp_esim_title": "旅行向けeSIMデータ",
-  "hubp_esim_sub": "Airalo — 現地・地域eSIM、到着してすぐデータ通信"
+  "hubp_esim_sub": "Airalo — 現地・地域eSIM、到着してすぐデータ通信",
+  "hub_klook_title": "{name}のホテル・アクティビティ",
+  "hub_klook_sub": "Klook — 宿泊・ツアー・入場チケットをまとめて予約",
+  "hub_rentacar_title": "{name}のレンタカー",
+  "hub_rentacar_sub": "GetRentacar — 現地レンタカーを比較してオンライン予約"
 }

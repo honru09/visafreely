@@ -824,5 +824,9 @@
   "hubp_ins_title": "Travel insurance for your trips",
   "hubp_ins_sub": "SafetyWing — travel medical cover, priced per day or by the month",
   "hubp_esim_title": "eSIM data for your trips",
-  "hubp_esim_sub": "Airalo — local and regional eSIMs, land with data working"
+  "hubp_esim_sub": "Airalo — local and regional eSIMs, land with data working",
+  "hub_klook_title": "Hotels & activities in {name}",
+  "hub_klook_sub": "Klook — stays, tours and attraction tickets in one booking",
+  "hub_rentacar_title": "Car rental in {name}",
+  "hub_rentacar_sub": "GetRentacar — compare local rental offers, book online"
 }
