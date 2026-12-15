@@ -125,6 +125,26 @@ const breadcrumbLd = {
       are shown in a dedicated section instead of being silently averaged.
     </p>
 
+    <section class="res-partner" aria-labelledby="res-partner-h">
+      <div class="res-partner-copy">
+        <h2 id="res-partner-h">Planning to work or settle abroad?</h2>
+        <p>
+          VisaFreely covers short-stay entry rules; for work visas, residence
+          routes, documents and official fees, Expato builds step-by-step move
+          plans from official government sources.
+        </p>
+      </div>
+      <a
+        class="btn res-partner-cta"
+        data-offer="expato-residency"
+        href="https://expato.ai/?utm_source=visafreely&utm_medium=referral&utm_campaign=expato-partner"
+        target="_blank"
+        rel="sponsored nofollow noopener"
+      >
+        Explore Expato move plans <span class="arr" aria-hidden="true">→</span>
+      </a>
+    </section>
+
     <p class="res-disclaimer">{residencyDisclaimer(verifiedLong)}</p>
   </div>
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
@@ -164,5 +184,26 @@ const breadcrumbLd = {
   .res-badge { font-weight: 700; font-size: 12px; padding: 3px 10px; border-radius: 999px; }
   .res-badge.open { background: #eef7f2; color: var(--brand-deep); border: 1px solid #bfe3d0; font-weight: 600; }
   .res-badge.closed { background: #fbe7e7; color: #9c1c1c; border: 1px solid #f0b4b4; }
+  .res-partner {
+    margin-top: 32px;
+    padding: 20px 22px;
+    background: var(--surface-2);
+    border: 1px solid var(--border-1);
+    border-radius: 16px;
+    box-shadow: var(--sh-sm);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 24px;
+    flex-wrap: wrap;
+  }
+  .res-partner-copy { flex: 1 1 280px; min-width: 0; }
+  .res-partner h2 { margin: 0 0 8px; color: var(--text-1); }
+  .res-partner p { margin: 0; max-width: 62ch; line-height: 1.65; color: var(--text-2); }
+  .res-partner-cta { flex: none; min-height: 44px; justify-content: center; }
+  @media (max-width: 560px) {
+    .res-partner { padding: 16px 17px; }
+    .res-partner-cta { width: 100%; }
+  }
   .res-disclaimer { margin-top: 26px; padding: 12px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; color: var(--muted); font-size: 13.5px; max-width: 85ch; }
 </style>
