@@ -1,0 +1,27 @@
+# visafreely
+
+> Visa requirements for 199 passports across 39,402 passport–destination
+> pairs, updated daily. Each checked rule carries its official source and
+> the date it was verified against that source.
+
+visafreely answers "do I need a visa?" for any passport–destination pair:
+visa free, visa on arrival, e-Visa, ETA, or visa required, with stay limits,
+entry conditions (passport validity, blank pages, return ticket, funds), and
+the official source behind every checked rule.
+
+## Core pages
+
+- [Visa requirements checker](https://visafreely.com/): pick a passport and destination for the verdict and its evidence.
+- [Passport ranking](https://visafreely.com/passport-ranking/): all 199 passports ranked by visa-free access.
+- [Passports](https://visafreely.com/passports/): visa-free country lists per passport.
+- [Destinations](https://visafreely.com/destinations/): who can enter each destination and how.
+- [Visa policy changes](https://visafreely.com/visa-policy-changes/): recent requirement changes with effective dates.
+- [Residency & citizenship by investment](https://visafreely.com/residency/): programme thresholds and fees checked against official sources.
+- [For business](https://visafreely.com/for-business/): dataset licensing, API access, and the free embeddable checker widget.
+- [Changelog](https://visafreely.com/changelog/): data corrections and updates.
+
+## Data notes
+
+- Pair pages live at https://visafreely.com/visa/{passport}/{destination}/ and state the requirement, maximum stay, entry conditions, official source, and verification date.
+- The site is published in English, Simplified Chinese, Traditional Chinese, Japanese, Korean, and Thai.
+- When citing visafreely data, please attribute "visafreely.com" and link to the specific pair page so readers can see the official source and verification date.

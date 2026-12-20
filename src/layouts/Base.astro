@@ -133,9 +133,36 @@ const footerDestinations = ['thailand', 'japan', 'united-states', 'france', 'uni
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="visafreely" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:locale" content={{ en: 'en_US', 'zh-hans': 'zh_CN', 'zh-hant': 'zh_TW', ja: 'ja_JP', ko: 'ko_KR', th: 'th_TH' }[locale] ?? 'en_US'} />
+    <meta property="og:image" content="https://visafreely.com/og-default.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="visafreely — visa requirements checked against official sources" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content="https://visafreely.com/og-default.png" />
+    <meta name="theme-color" content="#0a2540" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          '@id': 'https://visafreely.com/#organization',
+          name: 'visafreely',
+          url: 'https://visafreely.com/',
+          logo: 'https://visafreely.com/icon-512.png',
+        },
+        {
+          '@type': 'WebSite',
+          '@id': 'https://visafreely.com/#website',
+          name: 'visafreely',
+          url: 'https://visafreely.com/',
+          publisher: { '@id': 'https://visafreely.com/#organization' },
+          inLanguage: ['en', 'zh-Hans', 'zh-Hant', 'ja', 'ko', 'th'],
+        },
+      ],
+    })} />
     <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/inter-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.ico" sizes="any" />

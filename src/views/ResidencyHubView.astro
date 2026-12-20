@@ -30,7 +30,7 @@ const typeLabel = (r: ResidencyRoute) =>
 const closedLabel = (r: ResidencyRoute) =>
   r.type === 'cbi' ? 'Citizenship by investment' : 'Golden visa';
 const title = 'Residency & citizenship by investment — verified programme figures | VisaFreely';
-const description = `Investment citizenship and residence programmes with thresholds, government fees and status checked against official sources on ${verifiedLong} — closed programmes included and marked closed.`;
+const description = `Citizenship and residence by investment: thresholds, government fees and status checked against official sources on ${verifiedLong}.`;
 const absUrl = (p: string) => new URL(p, Astro.site).href;
 const breadcrumbLd = {
   '@context': 'https://schema.org',

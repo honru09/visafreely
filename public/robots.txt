@@ -2,4 +2,38 @@ User-agent: *
 Allow: /
 Disallow: /embed/
 
+# AI crawlers and answer engines are welcome (GEO): cite the pair page so
+# readers can see the official source and verification date.
+User-agent: GPTBot
+Allow: /
+Disallow: /embed/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /embed/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /embed/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /embed/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /embed/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /embed/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /embed/
+
+User-agent: CCBot
+Allow: /
+Disallow: /embed/
+
 Sitemap: https://visafreely.com/sitemap-index.xml

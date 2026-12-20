@@ -90,7 +90,10 @@ const insFact = insFactEntry
   ? { note: insuranceTextL(locale, insFactEntry, 'note') as string, sourceUrl: insFactEntry.sourceUrl, sourceName: insFactEntry.sourceName }
   : null;
 const faq = faqL(locale, pName, dName, row, extra, data.vintage, d.name);
-const title = T('pair_title', { p: pName, d: dName, verdict });
+const rawTitle = T('pair_title', { p: pName, d: dName, verdict });
+// SEO length guard: long country-name pairs reached 92 chars and lost the
+// verdict to SERP truncation; drop the generic suffix past 62 chars.
+const title = rawTitle.length > 62 ? rawTitle.replace(/ — Visa Requirements$/, '') : rawTitle;
 const description = T('pair_desc', { p: pName, d: dName, verdict });
 const statusColor = STATUS_COLOR[row.s];
 let sourceHost = '';
