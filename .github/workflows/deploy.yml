@@ -35,3 +35,7 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          # Artifact is ~935MB (64,914 pages); Pages syncing_files exceeded
+          # the default 600s timeout twice on 2026-12-21 (run 50809812529).
+          timeout: 1800000
