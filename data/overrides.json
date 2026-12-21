@@ -2951,11 +2951,11 @@
  },
  "CN:PH": {
   "status": "visa free",
-  "reason": "DFA announcement (Foreign Service Circular 2026-005, effective 16 Jan 2026): Chinese nationals may enter visa-free for up to 14 days for tourism/business, only via NAIA or Mactan-Cebu airports, non-extendable; the arrangement runs for one year.",
-  "source": "https://bworldonline.com/the-nation/2026/01/15/724589/chinese-allowed-visa-free-entry/",
-  "date": "2026-10-25",
+  "reason": "DFA announcement (Foreign Service Circular 2026-005, effective 16 Jan 2026; extended 23 Nov 2026): Chinese nationals may enter visa-free for up to 14 days for tourism/business, only via NAIA or Mactan-Cebu airports, non-extendible; the arrangement now runs until 15 January 2028.",
+  "source": "https://dfa.gov.ph/14-day-visa-free-entry-privilege-for-chinese-nationals-extended-for-one-year",
+  "date": "2026-12-21",
   "days": 14,
-  "valid_until": "2027-01-15"
+  "valid_until": "2028-01-15"
  },
  "SG:LK": {
   "status": "eta",
