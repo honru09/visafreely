@@ -203,6 +203,7 @@ const cutNote = ins ? insuranceTextL(locale, ins, 'cutNote') : null;
         <div class="k">{T('shelf_esim_k')}<span class="partner-tag">{T('partner_tag')}</span></div>
         <div class="t">Simbye</div>
         <p>{T('shelf_simbye_p')}</p>
+        <div class="promo-line"><span class="promo-text">{T('simbye_promo')}</span> <code class="promo-code">XINGRUN15</code></div>
         <a class="visit-link" data-offer={`simbye-${pos}`} href={simbyeHref} rel="sponsored nofollow noopener" target="_blank">{T('shelf_simbye_cta')} <span class="arr">→</span></a>
       </div>
     </div>
@@ -324,7 +325,10 @@ const cutNote = ins ? insuranceTextL(locale, ins, 'cutNote') : null;
       </span>
       <span class="q-main">
         <span class="q-name">Simbye</span>
-        <span class="q-sub q-sub--wrap">{T('shelf_q_simbye_sub')}</span>
+        <span class="q-sub q-sub--wrap q-sub--promo">
+          <span>{T('shelf_q_simbye_sub')}</span>
+          <span class="promo-inline"><span class="promo-text">{T('simbye_promo')}</span> <code class="promo-code">XINGRUN15</code></span>
+        </span>
       </span>
       <span class="partner-tag">{T('partner_tag')}</span>
       <span class="q-arr" aria-hidden="true">→</span>
@@ -410,3 +414,35 @@ const cutNote = ins ? insuranceTextL(locale, ins, 'cutNote') : null;
   </div>
 </section>
 )}
+
+<style>
+  .partner-tag { white-space: nowrap; }
+  .promo-line {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px;
+    margin: -6px 0 14px; font-size: 13.5px; line-height: 1.45; color: var(--text-2);
+  }
+  .q-sub--promo {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 8px;
+  }
+  .q-sub--promo > span { min-width: 0; max-width: 100%; overflow-wrap: break-word; }
+  .promo-inline {
+    display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 2px 5px;
+    color: var(--text-2);
+  }
+  .promo-text { font-weight: 600; }
+  .promo-code {
+    display: inline-block;
+    padding: 1px 6px; border-radius: 6px;
+    background: var(--f-bg); border: 1px dashed var(--f-border); color: var(--brand-deep);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 12px; font-weight: 700; letter-spacing: 0.04em; line-height: 1.35;
+    white-space: nowrap; user-select: all; -webkit-user-select: all;
+  }
+  @media (max-width: 720px) {
+    .promo-line {
+      grid-column: 1; grid-row: 4;
+      margin: 3px 0 0; font-size: 12.5px; line-height: 1.35;
+    }
+    .promo-code { font-size: 11.5px; padding: 1px 5px; }
+  }
+</style>
