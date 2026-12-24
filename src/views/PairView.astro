@@ -452,9 +452,9 @@ const subStr = {
     </div>
   </div>
 
-  {(row.s === 'R' || row.s === 'E' || row.s === 'T') && (
+  {(row.s === 'E' || row.s === 'T') && (
     <div class="sticky-bar" role="complementary" aria-label="Visa service">
-      <span class="sb-text">{row.s === 'R' ? T('pair_bar_r', { d: dName }) : row.s === 'E' ? T('pair_bar_e', { d: dName }) : T('pair_bar_t', { d: dName })}</span>
+      <span class="sb-text">{row.s === 'E' ? T('pair_bar_e', { d: dName }) : T('pair_bar_t', { d: dName })}</span>
       <a class="sb-btn" data-offer="evisas-bar" href={evisasBarHref} rel="sponsored nofollow noopener" target="_blank">{T('pair_bar_btn')}</a>
     </div>
   )}
