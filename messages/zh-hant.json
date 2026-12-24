@@ -836,5 +836,12 @@
   "hub_klook_title": "{name}酒店與活動",
   "hub_klook_sub": "Klook — 住宿、玩樂與門票一站預訂",
   "hub_rentacar_title": "{name}租車",
-  "hub_rentacar_sub": "GetRentacar — 比較當地租車報價，線上預訂"
+  "hub_rentacar_sub": "GetRentacar — 比較當地租車報價，線上預訂",
+  "fb_plan_lookups_200": "每月最多 200 次查詢",
+  "fb_plan_lookups_15k": "每月最多 15,000 次查詢",
+  "fb_plan_widget": "包含白標 widget",
+  "fb_plan_per_year": "/年",
+  "fb_plan_license_name": "資料授權",
+  "fb_plan_license_price": "$2,990/年起",
+  "fb_plan_license_desc": "完整資料集進你自己的系統：每週全量匯出加增量 diff，每條都帶官方出處與核驗日期。"
 }

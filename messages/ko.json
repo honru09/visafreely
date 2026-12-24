@@ -836,5 +836,12 @@
   "hub_klook_title": "{name} 호텔·액티비티",
   "hub_klook_sub": "Klook — 숙소·투어·입장권을 한 번에 예약",
   "hub_rentacar_title": "{name} 렌터카",
-  "hub_rentacar_sub": "GetRentacar — 현지 렌터카 비교하고 온라인 예약"
+  "hub_rentacar_sub": "GetRentacar — 현지 렌터카 비교하고 온라인 예약",
+  "fb_plan_lookups_200": "월 최대 200회 조회",
+  "fb_plan_lookups_15k": "월 최대 15,000회 조회",
+  "fb_plan_widget": "화이트라벨 위젯 포함",
+  "fb_plan_per_year": "/년",
+  "fb_plan_license_name": "데이터 라이선스",
+  "fb_plan_license_price": "연 $2,990부터",
+  "fb_plan_license_desc": "전체 데이터셋을 자체 시스템으로: 매주 전체 내보내기 + 증분 diff, 모든 쌍에 공식 출처와 확인 날짜 포함."
 }

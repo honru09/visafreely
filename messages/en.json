@@ -836,5 +836,12 @@
   "hub_klook_title": "Hotels & activities in {name}",
   "hub_klook_sub": "Klook — stays, tours and attraction tickets in one booking",
   "hub_rentacar_title": "Car rental in {name}",
-  "hub_rentacar_sub": "GetRentacar — compare local rental offers, book online"
+  "hub_rentacar_sub": "GetRentacar — compare local rental offers, book online",
+  "fb_plan_lookups_200": "Up to 200 lookups a month",
+  "fb_plan_lookups_15k": "Up to 15,000 lookups a month",
+  "fb_plan_widget": "White-label widget included",
+  "fb_plan_per_year": "/year",
+  "fb_plan_license_name": "Data License",
+  "fb_plan_license_price": "From $2,990/year",
+  "fb_plan_license_desc": "The full dataset in your own systems: weekly full export plus incremental diffs, official source and verification date on every pair."
 }

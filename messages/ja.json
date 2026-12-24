@@ -836,5 +836,12 @@
   "hub_klook_title": "{name}のホテル・アクティビティ",
   "hub_klook_sub": "Klook — 宿泊・ツアー・入場チケットをまとめて予約",
   "hub_rentacar_title": "{name}のレンタカー",
-  "hub_rentacar_sub": "GetRentacar — 現地レンタカーを比較してオンライン予約"
+  "hub_rentacar_sub": "GetRentacar — 現地レンタカーを比較してオンライン予約",
+  "fb_plan_lookups_200": "月200回まで照会可能",
+  "fb_plan_lookups_15k": "月15,000回まで照会可能",
+  "fb_plan_widget": "ホワイトラベルwidget込み",
+  "fb_plan_per_year": "/年",
+  "fb_plan_license_name": "データライセンス",
+  "fb_plan_license_price": "年額$2,990〜",
+  "fb_plan_license_desc": "データセット全体を自社システムへ：毎週のフルエクスポート＋増分diff、全ペアに公式情報源と確認日付き。"
 }
