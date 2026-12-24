@@ -25,7 +25,8 @@ const sd = JSON.parse(readFileSync('src/data/site-data.json', 'utf8'));
 const ver = JSON.parse(readFileSync('data/verified.json', 'utf8'));
 const policy = JSON.parse(readFileSync('src/data/policy-changes.json', 'utf8'));
 const changelog = JSON.parse(readFileSync('src/data/changelog.json', 'utf8'));
-const countries = sd.countries; // [{code, name, slug}]
+const countries = sd.countries;
+const seoWhitelist = new Set(JSON.parse(readFileSync('src/data/seo-whitelist.json', 'utf8'))); // pivot 2026-12-24 trim // [{code, name, slug}]
 const slugOf = Object.fromEntries(countries.map((c) => [c.code, c.slug]));
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -127,6 +128,7 @@ const flush = () => {
 for (const p of countries) {
   for (const d of countries) {
     if (p.code === d.code) continue;
+    if (!seoWhitelist.has(`${p.code}:${d.code}`)) continue; // long tail noindex, out of sitemap
     const v = ver[`${p.code}:${d.code}`];
     const dte = v ? v.date : null;
     buf.push(urlEntry(`${SITE}/visa/${p.slug}/${d.slug}/`, dte));
@@ -156,7 +158,8 @@ for (const loc of launched) {
     return s.length === 3 && s[0] === 'visa';
   };
   const coreName = `sitemap-${loc}-core.xml`;
-  const coreEntries = paths.filter((p) => !isPair(p))
+  const isHub = (p) => /^\/(passport|destination)\//.test(p);
+  const coreEntries = paths.filter((p) => !isPair(p) && !isHub(p)) // localized hubs/pairs noindex (pivot trim)
     .map((p) => {
       const dte = coreDateFor(p);
       noteShard(coreName, dte);
@@ -165,7 +168,7 @@ for (const loc of launched) {
   writeFileSync(`dist/${coreName}`, urlset(coreEntries));
   localeFiles.push(coreName);
   console.log(`sitemaps: ${coreName} urls=${coreEntries.length}`);
-  const pairPaths = paths.filter(isPair);
+  const pairPaths = []; // localized pairs noindex, out of sitemap
   let pbuf = [];
   let pidx = 0;
   const pflush = () => {

@@ -91,7 +91,7 @@ const stripRoutes = countries
   }));
 ---
 
-<Base title={title} description={description} locale={locale}>
+<Base title={title} description={description} locale={locale} noindex={locale !== 'en'}>
   <section class="band light">
     <div class="band-in">
       <div class="crumbs"><a href={href('/destinations/')}>{T('idxd_h1')}</a></div>

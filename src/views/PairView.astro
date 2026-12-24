@@ -12,6 +12,7 @@ import Shelf from '../components/Shelf.astro';
 import guidesRaw from '../data/destination-guides.json';
 import evisasCampaigns from '../data/evisas-campaigns.json';
 import c4NoindexRaw from '../data/c4-noindex.json';
+import seoWhitelistRaw from '../data/seo-whitelist.json';
 import Stamp from '../components/Stamp.astro';
 import ShareRow from '../components/ShareRow.astro';
 import ExploreStrip from '../components/ExploreStrip.astro';
@@ -64,7 +65,11 @@ const fmtDate = (iso: string) => (locale === 'en' ? formatDateLong(iso) : format
 // localized versions of the same pair stay indexable. Sitemap and
 // internal links are untouched.
 const C4_NOINDEX = new Set(c4NoindexRaw as string[]);
-const c4Noindex = locale === 'en' && C4_NOINDEX.has(`${p.code}:${d.code}`);
+// SEO trim (pivot verdict 2026-12-24): only ~1,000 whitelisted EN pair
+// pages stay indexable; EN long tail + all localized pairs noindex,follow.
+// Pages kept and reachable; sitemap lists whitelist only (gen-sitemaps).
+const SEO_WHITELIST = new Set(seoWhitelistRaw as string[]);
+const c4Noindex = locale !== 'en' || !SEO_WHITELIST.has(`${p.code}:${d.code}`) || C4_NOINDEX.has(`${p.code}:${d.code}`);
 const barSid = (evisasCampaigns as Record<string, string>)[`${p.code}:${d.code}`];
 const evisasBarHref = barSid ? `https://evisas.com/?ref=visafreely&sid=${barSid}` : 'https://evisas.com/?ref=visafreely';
 const extra = pairExtra(p.code, d.code);
